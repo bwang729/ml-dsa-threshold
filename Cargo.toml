@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["crates/fips204", "crates/threshold"]
+
+[profile.test]
+opt-level = 3

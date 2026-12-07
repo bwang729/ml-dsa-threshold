@@ -1,0 +1,44 @@
+{
+  "th_ml_dsa_44": {
+    "dealer_pk": "304f752f9ec52319251078a45dfa24001c9c8a8d774864a8af5eb7c62cb3b6cb",
+    "dealer_share_0": "177054a40822f0505f587a4f407b7573674290d660b21448776bd9887f3d7204",
+    "dealer_share_1": "72f679cf084837b551df22d9e1d53b0338c3e017b6bbdfba9007bb06c7ca63ad",
+    "dealer_share_2": "df3db92bfeff0345c730e469d5888f8f4c53dbbff60def4a6bb1f0baf93f4065",
+    "sign_attempts": 10,
+    "sign_transcript": [
+      "42144a5a4e79114bdcc81d0b1d596cdab6fd20c6f633dcb32a1614e8c0c030c6",
+      "481e35b0049d266cbe829195e7efe3b5b9a1ee5da013cdd8da1a89e9d68d5e2d",
+      "0fd6baa4a1bbd4f7042bfbf077fe0c5014bd55aa702e375356250d4d2ad999fd",
+      "7ad59f0c4462afe58699917357a0aa8030e115830501a335b09f019eb1c09ff3",
+      "813ddcbd5f31940cc20681e84901a3535a3dec58d36888aebfca4e886c73148e",
+      "abf25e89d5707b10ee73f03e6c814e8a4b796e08686165766a6f326a38b142b9",
+      "645f664b3899fc5d2be130278d3c6635bf61bb90e659f597d614d3fe37555ca6",
+      "00574b384cf1dd90526569b4fcaee6105031be6b8c0ba2d749a216d898d1285f",
+      "a00ada78dfb62fda47df68b95e6481ffb480783be33045af9f8d1d2427f906ee",
+      "7a9d2fed01f4ae1479b03db0a0a2ede68c160dbd20656f4fa54e1092c8de2c1c"
+    ],
+    "signature": "88c454d80e159c45fec6c436a33b9a89752bcba92a22e192affcf16d2bd0ab13"
+  },
+  "th_ml_dsa_65": {
+    "dealer_pk": "29f307cd8e91803a42be4a9f35469904e77cdccc5c6053fb788422b370ff9cf9",
+    "dealer_share_0": "72a6bfdf732d7db9ee598f2b816cfd3a8057b990aa28b33cf9f199d3e6d00e52",
+    "dealer_share_1": "6c14fd3556e1ea9692e5214e8428e844303a72c7dff027664ce05222240d55b1",
+    "dealer_share_2": "2fd96dc319fbae2df490f52528f57be5cb701e6804ba940786fe969c58aa9d7d",
+    "sign_attempts": 1,
+    "sign_transcript": [
+      "2a5a0f44e99b5eaf26bcb1ee3271d91874e58fd073fe5a2c40590c944233ddd3"
+    ],
+    "signature": "ebb473e5185097ff362f3d4873c0f8432c407134676607e32325947b6f0c614a"
+  },
+  "th_ml_dsa_87": {
+    "dealer_pk": "e45fd6fb6d7f83ba5d4e0ced51aa37021237eaf68ccec2a5000eddf1d679dbaf",
+    "dealer_share_0": "f60baf55326be9e29577385d312bfe135a78a5c5291c29e1c2b3df142364ccac",
+    "dealer_share_1": "a6660600b51ae7d3a602233f3abe045a87b1cb0624378166dce31aaecbd1af56",
+    "dealer_share_2": "c352b0157fe242feadd25f93177901b149066bd5526dfd602a7ace8814f16ab0",
+    "sign_attempts": 1,
+    "sign_transcript": [
+      "4833f68a68936abbe687f67b0ae0bcf046a5740357c73b0f5c4eadca27f631cb"
+    ],
+    "signature": "902745927c18cefcdd03e1f81af5e68fc922655a94ce9cc4f8a48500696feb89"
+  }
+}

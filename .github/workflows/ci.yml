@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+          targets: thumbv7em-none-eabihf
+      - name: Fetch NIST ACVP vectors
+        run: scripts/fetch-acvp.sh
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test --release
+      - name: Build for Cortex-M
+        run: cargo build --release --target thumbv7em-none-eabihf -p ml-dsa-threshold-fips204 -p ml-dsa-threshold
